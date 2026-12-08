@@ -5,6 +5,7 @@ import profilePic from "./assets/ProfilePic.jpeg";
 import creatorLogo from "./assets/RafaelsizaLogo.png";
 import developerLogo from "./assets/RafaelProgramadorLogo.png";
 import tacosLogo from "./assets/LogoTacosLosPrimos.png";
+import shelo from "./assets/sheloNabel.png";
 
 // Sustituye las X por los 10 dígitos de tu número de WhatsApp.
 // Incluye el código de país de México (52), sin + ni espacios.
@@ -44,6 +45,15 @@ const projects = [
     fallback: "TP",
     action: "Visitar página",
     url: "https://tacoslosprimos-landingp.vercel.app/",
+  },
+  {
+    title: "Sheló NABEL Con Rafael",
+    category: "FOOD & BUSINESS",
+    description: "Conoce nuestro negocio, menú y opciones para disfrutar.",
+    image: shelo,
+    fallback: "TP",
+    action: "Visitar página",
+    url: "https://shelo-nabel-con-rafael.vercel.app",
   },
 ];
 
