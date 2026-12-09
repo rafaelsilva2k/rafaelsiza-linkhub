@@ -49,7 +49,7 @@ const projects = [
   {
     title: "Sheló NABEL Con Rafael",
     category: "Cuidado Personal | Bienestar",
-    description: "Conoce nuestro negocio, menú y opciones para disfrutar.",
+    description: "Mejora tu bienestar y cuida de ti con nuestros productos y servicios.",
     image: shelo,
     fallback: "SN",
     action: "Visitar página",
