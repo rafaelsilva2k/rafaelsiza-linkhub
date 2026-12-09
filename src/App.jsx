@@ -48,10 +48,10 @@ const projects = [
   },
   {
     title: "Sheló NABEL Con Rafael",
-    category: "FOOD & BUSINESS",
+    category: "Cuidado Personal | Bienestar",
     description: "Conoce nuestro negocio, menú y opciones para disfrutar.",
     image: shelo,
-    fallback: "TP",
+    fallback: "SN",
     action: "Visitar página",
     url: "https://shelo-nabel-con-rafael.vercel.app",
   },
